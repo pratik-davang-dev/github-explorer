@@ -17,7 +17,7 @@ A small Python command-line tool that searches GitHub repositories by keyword an
 ## Setup
 
 ```
-git clone https://github.com/pratik-davang-devE/github-explorer.git
+git clone https://github.com/pratik-davang-dev/github-explorer.git
 cd github-explorer
 python -m venv .venv
 .venv\Scripts\activate
